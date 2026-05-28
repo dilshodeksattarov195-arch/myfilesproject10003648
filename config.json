@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searcheecrypt",
+        "uuid": 23102784,
+        "checksum": "cb2gv"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
